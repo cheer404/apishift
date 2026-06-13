@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ApiShift | OpenAI-compatible starter setup for small AI apps</title>
+    <meta
+      name="description"
+      content="ApiShift helps small developers reduce setup friction and test AI features with OpenAI-compatible starter guides, examples, and cost-control notes."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="ApiShift home">
+          <span class="brand-mark">A</span>
+          <span>ApiShift</span>
+        </a>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#use-cases">Use Cases</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-content">
+          <p class="eyebrow">Starter setup for small AI products</p>
+          <h1>Cut AI API costs without rewriting your app</h1>
+          <p class="hero-copy">
+            OpenAI-compatible setup guides and starter access for bots, writing
+            tools, and small AI apps.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#pricing">View Pricing</a>
+            <a class="button button-secondary" href="#how-it-works">How It Works</a>
+          </div>
+          <div class="hero-notes" aria-label="ApiShift highlights">
+            <span>OpenAI-compatible format</span>
+            <span>Bot-friendly examples</span>
+            <span>Cost-aware testing</span>
+          </div>
+        </div>
+
+        <aside class="console-preview" aria-label="ApiShift product console preview">
+          <div class="console-topbar">
+            <div>
+              <span class="window-dot"></span>
+              <span class="window-dot"></span>
+              <span class="window-dot"></span>
+            </div>
+            <strong>Status: Ready</strong>
+          </div>
+
+          <div class="console-body">
+            <div class="endpoint-card">
+              <span class="console-label">API endpoint</span>
+              <code>https://api.apishift.example/v1</code>
+            </div>
+
+            <div class="console-grid">
+              <div class="console-tile">
+                <span class="console-label">Model routing</span>
+                <strong>Chat, draft, summary</strong>
+                <p>Suggested routes for common small-app tasks.</p>
+              </div>
+              <div class="console-tile">
+                <span class="console-label">Cost guard</span>
+                <strong>Token-aware defaults</strong>
+                <p>Notes for max tokens, retries, and prompt size.</p>
+              </div>
+            </div>
+
+            <div class="usage-panel">
+              <div>
+                <span class="console-label">Usage limit</span>
+                <strong>Demo-stage cap</strong>
+              </div>
+              <div class="usage-bar" aria-hidden="true">
+                <span></span>
+              </div>
+            </div>
+
+            <div class="log-panel">
+              <div class="log-heading">
+                <span class="console-label">Request logs</span>
+                <span>Last tests</span>
+              </div>
+              <div class="log-row">
+                <span class="log-status ok"></span>
+                <span>POST /chat/completions</span>
+                <strong>ready</strong>
+              </div>
+              <div class="log-row">
+                <span class="log-status warn"></span>
+                <span>Prompt size check</span>
+                <strong>review</strong>
+              </div>
+              <div class="log-row">
+                <span class="log-status ok"></span>
+                <span>Bot reply test</span>
+                <strong>passed</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="benefit-strip" aria-label="ApiShift benefits">
+        <span>Lower setup friction</span>
+        <span>Faster integration</span>
+        <span>OpenAI-compatible format</span>
+        <span>Cost-aware testing</span>
+      </section>
+
+      <section class="section problem-section">
+        <div class="section-heading">
+          <p class="eyebrow">The problem</p>
+          <h2>Small apps often hit cost and setup friction early</h2>
+          <p>
+            Bot makers and solo developers need a practical path from idea to
+            testing without getting stuck in complex integration details.
+          </p>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card">
+            <span class="card-icon">$</span>
+            <h3>API costs climb fast</h3>
+            <p>
+              Repeated testing, retries, and long prompts can make early
+              experiments harder to budget.
+            </p>
+          </article>
+          <article class="problem-card">
+            <span class="card-icon">D</span>
+            <h3>Docs can feel scattered</h3>
+            <p>
+              Setup notes, request formats, and example code are often spread
+              across too many places.
+            </p>
+          </article>
+          <article class="problem-card">
+            <span class="card-icon">M</span>
+            <h3>Model choices are unclear</h3>
+            <p>
+              Choosing a practical model for chat, writing, or automation takes
+              time when cost is a concern.
+            </p>
+          </article>
+          <article class="problem-card">
+            <span class="card-icon">!</span>
+            <h3>Integration errors slow testing</h3>
+            <p>
+              Base URL, client settings, request payloads, and environment
+              variables can all break a first test.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section features-section" id="features">
+        <div class="section-heading centered">
+          <p class="eyebrow">Features</p>
+          <h2>Everything a small developer needs to start testing</h2>
+          <p>
+            ApiShift keeps the setup focused: compatible client patterns,
+            practical examples, and cautious testing guidance.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <h3>Drop-in base_url setup</h3>
+            <p>
+              Follow a short endpoint configuration path for apps that already
+              use a compatible client.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <h3>Starter code examples</h3>
+            <p>
+              Use Python and JavaScript request examples as a clean starting
+              point for early tests.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <h3>Bot integration examples</h3>
+            <p>
+              Apply bot-focused patterns for message handling, reply limits, and
+              safer testing habits.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">04</span>
+            <h3>Model recommendation notes</h3>
+            <p>
+              Compare practical model choices for chat replies, summaries,
+              drafts, and simple automation.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">05</span>
+            <h3>Cost-control checklist</h3>
+            <p>
+              Review prompt length, max tokens, retry behavior, and logging
+              before scaling tests.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">06</span>
+            <h3>Demo-stage safety guidance</h3>
+            <p>
+              Keep experiments cautious and avoid sensitive data while your
+              setup is still being validated.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section use-case-section" id="use-cases">
+        <div class="section-heading">
+          <p class="eyebrow">Use cases</p>
+          <h2>Built for practical prototypes and small production paths</h2>
+          <p>
+            ApiShift is designed for developers who need clear setup materials
+            before committing to a larger integration.
+          </p>
+        </div>
+        <div class="use-case-grid">
+          <article>
+            <h3>Telegram bots</h3>
+            <p>Reply flows, command handlers, and controlled test prompts.</p>
+          </article>
+          <article>
+            <h3>Discord bots</h3>
+            <p>Community helpers, moderation drafts, and lightweight chat tools.</p>
+          </article>
+          <article>
+            <h3>AI writing tools</h3>
+            <p>Drafting, rewriting, summarizing, and tone adjustment tests.</p>
+          </article>
+          <article>
+            <h3>Small SaaS apps</h3>
+            <p>Feature validation for chat, support, notes, and workflows.</p>
+          </article>
+          <article>
+            <h3>Student side projects</h3>
+            <p>Simple integration materials for coursework and portfolio builds.</p>
+          </article>
+          <article>
+            <h3>Internal automation demos</h3>
+            <p>Controlled demos for routing, summaries, and assistant-style flows.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section comparison-section">
+        <div class="section-heading centered">
+          <p class="eyebrow">Comparison</p>
+          <h2>Spend less time sorting setup details</h2>
+        </div>
+        <div class="comparison-grid">
+          <article class="comparison-card muted-card">
+            <span class="comparison-label">Do it yourself</span>
+            <h3>Research, compare, debug, repeat</h3>
+            <ul>
+              <li>Complex documentation across multiple topics</li>
+              <li>Pricing details that take time to understand</li>
+              <li>Model selection without clear testing notes</li>
+              <li>Connection errors from small setup mistakes</li>
+            </ul>
+          </article>
+          <article class="comparison-card highlight-card">
+            <span class="comparison-label">Use ApiShift starter setup</span>
+            <h3>Start from organized materials</h3>
+            <ul>
+              <li>Prepared setup guides for compatible clients</li>
+              <li>Python and JavaScript examples</li>
+              <li>Recommended configurations for common use cases</li>
+              <li>Cost-control advice for demo-stage testing</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section pricing-section" id="pricing">
+        <div class="section-heading centered">
+          <p class="eyebrow">Pricing</p>
+          <h2>Start small and test before scaling</h2>
+          <p>
+            Choose the setup materials that match your stage. Each pack keeps
+            the focus on practical setup, examples, and cost awareness.
+          </p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div class="plan-header">
+              <h3>Test Pack</h3>
+              <p>For a quick compatibility check.</p>
+            </div>
+            <p class="price">$1</p>
+            <ul>
+              <li>Setup guide</li>
+              <li>Sample code</li>
+              <li>Base URL checklist</li>
+              <li>Demo-stage testing notes</li>
+            </ul>
+            <a class="button button-secondary" href="#pricing">View Test Pack</a>
+          </article>
+          <article class="pricing-card featured">
+            <div class="plan-label">Recommended</div>
+            <div class="plan-header">
+              <h3>Starter Pack</h3>
+              <p>For small apps ready to test flows.</p>
+            </div>
+            <p class="price">$5</p>
+            <ul>
+              <li>Starter access instructions</li>
+              <li>Python and JavaScript examples</li>
+              <li>Model recommendations</li>
+              <li>Cost-control checklist</li>
+            </ul>
+            <a class="button button-primary" href="#pricing">View Starter Pack</a>
+          </article>
+          <article class="pricing-card">
+            <div class="plan-header">
+              <h3>Bot Pack</h3>
+              <p>For bot builders testing reply flows.</p>
+            </div>
+            <p class="price">$19</p>
+            <ul>
+              <li>Telegram bot setup examples</li>
+              <li>Discord bot setup examples</li>
+              <li>Cost-saving guide</li>
+              <li>Request logging checklist</li>
+            </ul>
+            <a class="button button-secondary" href="#pricing">View Bot Pack</a>
+          </article>
+        </div>
+        <p class="pricing-note">
+          Payment links are not active yet. This page is currently a
+          first-version product preview.
+        </p>
+      </section>
+
+      <section class="section process-section" id="how-it-works">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2>From setup materials to your first lower-cost test</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span>Step 1</span>
+            <h3>Choose a pack</h3>
+            <p>Pick the setup path that matches your app and testing stage.</p>
+          </article>
+          <article class="step">
+            <span>Step 2</span>
+            <h3>Get setup materials</h3>
+            <p>Review guides, examples, and access instructions before testing.</p>
+          </article>
+          <article class="step">
+            <span>Step 3</span>
+            <h3>Replace your base_url</h3>
+            <p>Keep your compatible client pattern and update the endpoint.</p>
+          </article>
+          <article class="step">
+            <span>Step 4</span>
+            <h3>Start controlled testing</h3>
+            <p>Use limits, short prompts, and logs to keep early usage measured.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section docs-section">
+        <div class="section-heading">
+          <p class="eyebrow">Developer docs</p>
+          <h2>Python OpenAI-compatible client example</h2>
+          <p>
+            A minimal request pattern for apps that already use a compatible
+            client interface.
+          </p>
+        </div>
+        <div class="docs-layout">
+          <div class="docs-copy">
+            <h3>Drop-in client pattern</h3>
+            <p>
+              Keep your application logic focused on messages and model choice.
+              The setup materials explain where to place the endpoint and key
+              placeholder during local testing.
+            </p>
+            <ul>
+              <li>Use environment variables for real credentials.</li>
+              <li>Start with short prompts and low max token values.</li>
+              <li>Do not send sensitive data during demo-stage tests.</li>
+            </ul>
+          </div>
+          <div class="code-card">
+            <div class="code-header">
+              <div>
+                <span class="code-dot"></span>
+                <span>python</span>
+              </div>
+              <button class="copy-button" type="button" data-copy-code>
+                Copy
+              </button>
+            </div>
+            <pre><code id="sample-code">from openai import OpenAI
+
+client = OpenAI(
+    base_url="https://api.apishift.example/v1",
+    api_key="sk-your-apishift-key"
+)
+
+response = client.chat.completions.create(
+    model="small-chat-model",
+    messages=[
+        {"role": "system", "content": "You are a concise assistant."},
+        {"role": "user", "content": "Write a short welcome message."}
+    ],
+    max_tokens=120
+)
+
+print(response.choices[0].message.content)</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <div class="section-heading centered">
+          <p class="eyebrow">FAQ</p>
+          <h2>Clear answers before you test</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Is this an official OpenAI service?</summary>
+            <p>
+              No. ApiShift is an independent setup and integration service, not
+              an official OpenAI service.
+            </p>
+          </details>
+          <details>
+            <summary>Is usage unlimited?</summary>
+            <p>No. ApiShift does not provide unlimited usage.</p>
+          </details>
+          <details>
+            <summary>Can I send sensitive data?</summary>
+            <p>Not recommended during the demo/testing stage.</p>
+          </details>
+          <details>
+            <summary>Do I need to rewrite my app?</summary>
+            <p>
+              Usually no, if your app already uses an OpenAI-compatible client.
+            </p>
+          </details>
+          <details>
+            <summary>What happens after purchase?</summary>
+            <p>You receive setup materials and access instructions.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="disclaimer" aria-label="Important disclaimer">
+        <strong>Disclaimer:</strong> ApiShift is an independent setup and
+        integration service, not an official OpenAI service. ApiShift does not
+        provide unlimited usage. Sending sensitive data is not recommended
+        during the demo/testing stage.
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark">A</span>
+          <span>ApiShift</span>
+        </a>
+        <p>
+          ApiShift is an independent setup and integration service, not an
+          official OpenAI service.
+        </p>
+        <p class="footer-contact">Contact: contact@apishift.example</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Contact</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
